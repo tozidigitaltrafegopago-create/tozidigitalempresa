@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weverton Camargo - Gestor de Tráfego Pago</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+
+    <style>
+        body { font-family: "Poppins", sans-serif; }
+        .fade-in { animation: fadeIn 1s ease-in-out; }
+        @keyframes fadeIn { from {opacity:0;transform:translateY(20px);} to {opacity:1;transform:translateY(0);} }
+        .slide-in-left { animation: slideInLeft 1s ease-in-out; }
+        @keyframes slideInLeft { from {opacity:0;transform:translateX(-50px);} to {opacity:1;transform:translateX(0);} }
+        .hover-scale:hover { transform: scale(1.05); transition:.3s; }
+        .btn-orange { background:#f57c00;color:#fff;border-radius:8px;padding:12px 24px;font-weight:600;transition:.3s; }
+        .btn-orange:hover { background:#e65100; }
+        .card-shadow { box-shadow:0 4px 6px rgba(0,0,0,0.1); }
+
+        input, select {
+            background:#333;border:1px solid #555;color:#fff;
+            border-radius:8px;padding:12px;width:100%;margin-bottom:1rem;
+        }
+        input:focus, select:focus{border-color:#f57c00;outline:none;}
+    </style>
+</head>
+
+<body class="bg-black text-white">
+
+<!-- HEADER -->
+<header class="bg-black p-4 flex justify-center">
+    <img src="img/LogoTozi.png" alt="Logo Tozidigital" class="h-12">
+</header>
+
+<!-- HERO -->
+<section class="bg-black py-20 px-4 md:px-8 lg:px-16 flex flex-col md:flex-row items-center justify-between min-h-screen">
+    <div class="md:w-1/2 fade-in">
+       <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+    <span class="text-orange-500 font-bold">Acelere</span> o crescimento do seu negócio com 
+    <span class="text-orange-500 font-bold">tráfego pago</span> de alta performance
+</h1>
+        <p class="text-lg md:text-xl mb-8 text-gray-300">Gestão estratégica de anúncios para empresas que querem vender mais todos os dias.</p>
+
+        <a href="https://wa.me/5514981537638?text=Olá%20Weverton,%20quero%20saber%20mais%20sobre%20seus%20serviços!" class="btn-orange inline-block hover-scale">
+            <i class="fab fa-whatsapp mr-2"></i>Fale Comigo no WhatsApp
+        </a>
+    </div>
+
+    <div class="md:w-1/2 mt-8 md:mt-0 slide-in-left flex justify-center">
+        <img src="img/Profissional.png" class="rounded-lg shadow-lg max-w-xs md:max-w-sm">
+    </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="bg-gray-900 py-20 px-4 md:px-8 lg:px-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Por que escolher meus serviços?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-gray-800 p-6 rounded-lg card-shadow hover-scale fade-in">
+            <i class="fas fa-users text-4xl text-orange-500 mb-4"></i>
+            <h3 class="text-xl font-semibold mb-2">Mais leads qualificados</h3>
+            <p class="text-gray-300">Atraia prospects interessados e prontos para converter.</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-lg card-shadow hover-scale fade-in">
+            <i class="fas fa-chart-line text-4xl text-orange-500 mb-4"></i>
+            <h3 class="text-xl font-semibold mb-2">Mais vendas todos os dias</h3>
+            <p class="text-gray-300">Campanhas otimizadas para maximizar conversões.</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-lg card-shadow hover-scale fade-in">
+            <i class="fas fa-cogs text-4xl text-orange-500 mb-4"></i>
+            <h3 class="text-xl font-semibold mb-2">Estratégia personalizada</h3>
+            <p class="text-gray-300">Planejamento sob medida para seu negócio.</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-lg card-shadow hover-scale fade-in">
+            <i class="fas fa-sync-alt text-4xl text-orange-500 mb-4"></i>
+            <h3 class="text-xl font-semibold mb-2">Otimização contínua</h3>
+            <p class="text-gray-300">Ajustes constantes para melhores resultados.</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-lg card-shadow hover-scale fade-in">
+            <i class="fas fa-file-alt text-4xl text-orange-500 mb-4"></i>
+            <h3 class="text-xl font-semibold mb-2">Relatórios simples e claros</h3>
+            <p class="text-gray-300">Acompanhamento transparente dos resultados.</p>
+        </div>
+
+        <div class="bg-gray-800 p-6 rounded-lg card-shadow hover-scale fade-in">
+            <i class="fas fa-laptop text-4xl text-orange-500 mb-4"></i>
+            <h3 class="text-xl font-semibold mb-2">Landing Pages Otimizadas</h3>
+            <p class="text-gray-300">Projetadas para alta conversão.</p>
+        </div>
+    </div>
+</section>
+
+<!-- TRAJETÓRIA -->
+<section class="bg-gray-900 py-20 px-4 md:px-8 lg:px-16 max-w-4xl mx-auto fade-in">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center">Minha Trajetória</h2>
+<p class="text-lg text-gray-300 mb-4">
+    Sou um profissional especializado em gestão de tráfego pago, com uma trajetória construída em empresas que têm o cliente como prioridade. Experiência na maior varejista do mundo 
+    <span class="font-bold text-orange-500">Amazon Brasil</span>
+    e, anteriormente, liderei times no 
+    <span class="font-bold text-orange-500">Reclame AQUI</span>, 
+    onde meu foco sempre foi transformar reclamações em soluções e reforçar a satisfação do cliente por meio do princípio de obsessão pelo cliente posicionando a Amazon como a melhor empresa em satisfação do cliente.
+    Levo essa mesma filosofia para o marketing digital: criar anúncios que não apenas promovem uma oferta, mas apresentam a identidade da sua empresa de forma estratégica. Meu compromisso é posicionar sua marca de maneira inteligente, gerar confiança e atrair clientes que realmente valorizem seu negócio — garantindo resultados consistentes e fidelização.
+    Meu objetivo é unir estratégia, clareza e propósito para que sua empresa seja vista, lembrada e escolhida.
+</p>
+
+    <p class="text-lg text-gray-300 mb-4">
+        No marketing digital aplico estratégia, clareza e posicionamento para tornar sua empresa visível, lembrada e escolhida.
+    </p>
+</section>
+
+<!-- PLANOS -->
+<section class="bg-black py-20 px-4 md:px-8 lg:px-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Escolha o Plano Perfeito</h2>
+    <p class="text-lg text-center mb-12 text-gray-300">Soluções personalizadas para cada fase do seu negócio</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-gray-800 p-8 rounded-lg card-shadow hover-scale fade-in">
+            <h3 class="text-2xl font-semibold mb-4">Piloto</h3>
+            <p class="text-sm mb-6 text-orange-500 font-semibold">Sob Consulta</p>
+            <ul class="text-gray-300 mb-6">
+                <li>✔ 1 campanha</li><li>✔ 1 criativo</li><li>✔ Otimização leve</li><li>✔ Relatório final</li>
+            </ul>
+            <a href="https://wa.me/5514981537638?text=Quero%20o%20Plano%20Piloto!" class="btn-orange block text-center hover-scale">Escolher</a>
+        </div>
+
+        <div class="bg-gray-800 p-8 rounded-lg card-shadow hover-scale fade-in">
+            <h3 class="text-2xl font-semibold mb-4">Essencial</h3>
+            <p class="text-sm mb-6 text-orange-500 font-semibold">Sob Consulta</p>
+            <ul class="text-gray-300 mb-6">
+                <li>✔ 1 campanha</li><li>✔ 2 criativos/mês</li><li>✔ Segmentação otimizada</li><li>✔ Suporte WhatsApp</li>
+            </ul>
+            <a href="https://wa.me/5514981537638?text=Quero%20o%20Essencial!" class="btn-orange block text-center hover-scale">Escolher</a>
+        </div>
+
+        <div class="bg-gray-800 p-8 rounded-lg card-shadow hover-scale fade-in border-2 border-orange-500 relative">
+            <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-orange-500 text-white px-3 py-1 rounded-full text-sm">Mais Popular</span>
+            <h3 class="text-2xl font-semibold mb-4">Performance</h3>
+            <p class="text-sm mb-6 text-orange-500 font-semibold">Sob Consulta</p>
+            <ul class="text-gray-300 mb-6">
+                <li>✔ 1-2 campanhas</li><li>✔ Otimização semanal</li><li>✔ 4 criativos/mês</li><li>✔ Copywriting</li>
+            </ul>
+            <a href="https://wa.me/5514981537638?text=Quero%20Performance!" class="btn-orange block text-center hover-scale">Escolher</a>
+        </div>
+
+        <div class="bg-gray-800 p-8 rounded-lg card-shadow hover-scale fade-in">
+            <h3 class="text-2xl font-semibold mb-4">Premium</h3>
+            <p class="text-sm mb-6 text-orange-500 font-semibold">Sob Consulta</p>
+            <ul class="text-gray-300 mb-6">
+                <li>✔ Funil completo</li><li>✔ 6 criativos/mês</li><li>✔ Consultoria</li><li>✔ Suporte VIP</li>
+            </ul>
+            <a href="https://wa.me/5514981537638?text=Quero%20Premium!" class="btn-orange block text-center hover-scale">Escolher</a>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL COM FORM -->
+<section class="bg-gray-900 py-20 px-4 md:px-8 lg:px-16 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8">Pronto para escalar o seu negócio?</h2>
+    <p class="text-lg text-gray-300 mb-8">Preencha o formulário abaixo e solicite seu orçamento.</p>
+
+    <form id="leadForm" action="send.php" method="POST" class="max-w-xl mx-auto text-left">
+
+        <label>Nome</label>
+        <input type="text" id="nome" name="nome" required />
+
+        <label>Empresa</label>
+        <input type="text" id="empresa" name="empresa" required />
+
+        <label>E-mail</label>
+        <input type="email" id="email" name="email" required />
+
+        <label>Telefone</label>
+        <input type="text" id="telefone" name="telefone" required />
+
+        <label>Plano</label>
+        <select id="plano" name="plano" required>
+            <option value="">Selecione...</option>
+            <option value="Piloto">Piloto</option>
+            <option value="Essencial">Essencial</option>
+            <option value="Performance">Performance</option>
+            <option value="Premium">Premium</option>
+        </select>
+
+        <button type="submit" class="btn-orange mt-4">Enviar</button>
+    </form>
+</section>
+
+<footer class="bg-black py-8 text-center">
+    <p class="font-semibold">Weverton Camargo</p>
+    <p class="text-gray-400">Gestor de Tráfego Pago</p>
+    <p class="text-gray-400">Email:
+        <a href="mailto:tozidigital.trafegopago@gmail.com" class="text-orange-500">tozidigital.trafegopago@gmail.com</a>
+    </p>
+    <p class="text-gray-400 mb-4">Telefone: (14) 98153-7638</p>
+    <a href="https://wa.me/5514981537638" class="btn-orange hover-scale">
+        <i class="fab fa-whatsapp mr-2"></i>Contato via WhatsApp
+    </a>
+</footer>
+
+<script>
+document.getElementById("leadForm").addEventListener("submit", function(event) {
+
+    if (!this.checkValidity()) return;
+
+    const nome = document.getElementById("nome").value;
+    const empresa = document.getElementById("empresa").value;
+    const email = document.getElementById("email").value;
+    const telefone = document.getElementById("telefone").value;
+    const plano = document.getElementById("plano").value;
+
+    const mensagem = `Olá Weverton! Meu nome é ${nome}, da empresa ${empresa}. Email: ${email}, Telefone: ${telefone}. Plano desejado: ${plano}.`;
+
+    setTimeout(() => {
+        window.open(`https://wa.me/5514981537638?text=${encodeURIComponent(mensagem)}`, "_blank");
+    }, 300);
+});
+</script>
+
+</body>
+</html>
